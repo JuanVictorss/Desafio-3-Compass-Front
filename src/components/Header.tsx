@@ -1,23 +1,25 @@
-// HeaderComponent.js
-import React from "react";
-
 function Header() {
   return (
     <header>
       <nav>
+        <div>LOGO</div>
         <ul>
           <li>
             <a href="#">Home</a>
           </li>
           <li>
-            <a href="#">Sobre</a>
+            <a href="#">Getting a Taxi</a>
           </li>
           <li>
-            <a href="#">Serviços</a>
+            <a href="#">Mobile App</a>
           </li>
           <li>
-            <a href="#">Contato</a>
+            <a href="#">Contact Us</a>
           </li>
+          <div>
+            <p>SINO</p>
+            <p>PROFILE</p>
+          </div>
         </ul>
       </nav>
     </header>
