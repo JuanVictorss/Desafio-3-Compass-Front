@@ -1,0 +1,27 @@
+.header {
+  height: 80px;
+  display: flex;
+  align-items: center;
+}
+
+.header nav {
+  margin-left: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.header ul {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  list-style-type: none;
+}
+
+.header div {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  margin-right: 20px;
+}

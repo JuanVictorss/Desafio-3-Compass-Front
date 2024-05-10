@@ -3,6 +3,7 @@ const Main = () => {
     <div>
       <main>
         <section>
+          <img src="./Logo.jpg" alt="" />
           <div>
             <p>NEED A RIDE?</p>
             <h1>Book with myRIDE now!</h1>
