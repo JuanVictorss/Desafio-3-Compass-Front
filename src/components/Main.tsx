@@ -7,8 +7,10 @@ const Main = () => {
         <section>
           <div className={classes.sectionA}>
             <div className={classes.imagem}>
-              IMAGEM
-              <img src="./Logo.jpg" alt="" />
+              <img
+                src="https://pitobucket.s3.us-east-2.amazonaws.com/Section+1/Image.svg"
+                alt=""
+              />
             </div>
             <div className={classes.texto}>
               <div>

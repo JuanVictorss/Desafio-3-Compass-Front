@@ -5,7 +5,14 @@ function Header() {
     <div>
       <header className={classes.header}>
         <nav>
-          <div>logo</div>
+          <div>
+            <a href="#">
+              <img
+                src="https://pitobucket.s3.us-east-2.amazonaws.com/Header/Logo+(1).svg"
+                alt=""
+              />
+            </a>
+          </div>
           <ul>
             <li>
               <a href="#">Home</a>
@@ -21,8 +28,22 @@ function Header() {
             </li>
           </ul>
           <div>
-            <p>SINO</p>
-            <p>PROFILE</p>
+            <p>
+              <a href="">
+                <img
+                  src="https://pitobucket.s3.us-east-2.amazonaws.com/Header/bell-icon.svg"
+                  alt=""
+                />
+              </a>
+            </p>
+            <p>
+              <a href="">
+                <img
+                  src="https://pitobucket.s3.us-east-2.amazonaws.com/Header/user-avatar.svg"
+                  alt=""
+                />
+              </a>
+            </p>
           </div>
         </nav>
       </header>
