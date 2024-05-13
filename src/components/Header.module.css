@@ -20,6 +20,10 @@
   list-style-type: none;
 }
 
+.home {
+  color: #fba403;
+}
+
 .header div {
   display: flex;
   flex-direction: row;

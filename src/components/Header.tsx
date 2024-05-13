@@ -15,7 +15,9 @@ function Header() {
           </div>
           <ul>
             <li>
-              <a href="#">Home</a>
+              <a className={classes.home} href="#">
+                Home
+              </a>
             </li>
             <li>
               <a href="#">Getting a Taxi</a>
@@ -28,7 +30,7 @@ function Header() {
             </li>
           </ul>
           <div className={classes.icones}>
-            <a href="">
+            <a href="google.com">
               <img
                 src="https://pitobucket.s3.us-east-2.amazonaws.com/Header/bell-icon.svg"
                 alt=""
@@ -37,7 +39,7 @@ function Header() {
 
             <div className={classes.separador}></div>
 
-            <a href="">
+            <a href="google.com">
               <img
                 src="https://pitobucket.s3.us-east-2.amazonaws.com/Header/user-avatar.svg"
                 alt=""
