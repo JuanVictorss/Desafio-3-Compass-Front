@@ -13,6 +13,7 @@
 }
 
 .header ul {
+  align-items: center;
   display: flex;
   flex-direction: row;
   gap: 30px;
@@ -22,6 +23,16 @@
 .header div {
   display: flex;
   flex-direction: row;
-  gap: 40px;
   margin-right: 20px;
+}
+
+.separador {
+  width: 29.78px;
+  border-right: 0.7px solid #333333;
+}
+
+.icones {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
 }

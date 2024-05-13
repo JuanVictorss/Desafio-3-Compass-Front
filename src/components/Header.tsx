@@ -27,23 +27,22 @@ function Header() {
               <a href="#">Contact Us</a>
             </li>
           </ul>
-          <div>
-            <p>
-              <a href="">
-                <img
-                  src="https://pitobucket.s3.us-east-2.amazonaws.com/Header/bell-icon.svg"
-                  alt=""
-                />
-              </a>
-            </p>
-            <p>
-              <a href="">
-                <img
-                  src="https://pitobucket.s3.us-east-2.amazonaws.com/Header/user-avatar.svg"
-                  alt=""
-                />
-              </a>
-            </p>
+          <div className={classes.icones}>
+            <a href="">
+              <img
+                src="https://pitobucket.s3.us-east-2.amazonaws.com/Header/bell-icon.svg"
+                alt=""
+              />
+            </a>
+
+            <div className={classes.separador}></div>
+
+            <a href="">
+              <img
+                src="https://pitobucket.s3.us-east-2.amazonaws.com/Header/user-avatar.svg"
+                alt=""
+              />
+            </a>
           </div>
         </nav>
       </header>
