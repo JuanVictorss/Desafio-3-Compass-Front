@@ -2,7 +2,10 @@ function Footer() {
   return (
     <footer>
       <div>
-        <p>MY RIDE LOGO</p>
+        <img
+          src="https://pitobucket.s3.us-east-2.amazonaws.com/Footer/Logo.svg"
+          alt=""
+        />
         <p>MyRide Inc., 2nd Floor, New York, NY 10016</p>
       </div>
       <div>

@@ -1,0 +1,170 @@
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.sectionC {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 30px;
+  gap: 24px;
+
+  width: 1324px;
+  height: 871px;
+
+  background: #282828;
+  border-radius: 10px;
+}
+
+.texto {
+  background: #282828;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  align-content: center;
+}
+.texto h1 {
+  font-weight: 700;
+  font-size: 27px;
+  line-height: 36px;
+  letter-spacing: -0.25px;
+
+  color: #fba403;
+  background: #282828;
+}
+
+.texto h2 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+
+  background: #282828;
+}
+
+img {
+  background: #282828;
+}
+
+input {
+  padding: 0px 10px 0px 0px;
+  gap: 10px;
+
+  width: 632px;
+  height: 57px;
+  background: #282828;
+}
+
+input::placeholder {
+  position: absolute;
+  left: 16.5px;
+  top: 16.5px;
+
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+
+  letter-spacing: 0.15px;
+
+  color: rgba(102, 102, 102, 0.87);
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px 10px 0px 0px;
+  gap: 10px;
+  background: #282828;
+}
+.nome {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding-right: 20px;
+  gap: 20px;
+  background: #282828;
+}
+
+.check {
+  display: flex;
+  justify-content: space-evenly;
+  background: #282828;
+}
+.check p {
+  width: 1228.99px;
+  background: #282828;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  border-radius: 34px;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: #fba403;
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+.type {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  align-content: center;
+  padding: 0px;
+  gap: 10px;
+
+  width: 620px;
+  height: 80px;
+  background: #282828;
+}
+
+button {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 24px;
+  gap: 10px;
+
+  width: 200px;
+  height: 56px;
+
+  background: #fba403;
+  border-radius: 6px;
+}

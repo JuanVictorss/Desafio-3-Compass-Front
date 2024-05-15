@@ -106,7 +106,6 @@ const Main = () => {
             </div>
           </div>
         </section>
-        <section className={classes.sectionC}>section 3</section>
       </main>
     </div>
   );
