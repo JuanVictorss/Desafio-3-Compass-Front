@@ -1,30 +1,81 @@
+import classes from "./Footer.module.css";
+
 function Footer() {
   return (
     <footer>
-      <div>
+      <div className={classes.pag}>
         <img
           src="https://pitobucket.s3.us-east-2.amazonaws.com/Footer/Logo.svg"
           alt=""
         />
         <p>MyRide Inc., 2nd Floor, New York, NY 10016</p>
+        <ul>
+          <li>
+            <img
+              src="https://pitobucket.s3.us-east-2.amazonaws.com/Footer/Facebook.svg"
+              alt=""
+            />
+          </li>
+          <li>
+            <img
+              src="https://pitobucket.s3.us-east-2.amazonaws.com/Footer/Instagram.svg"
+              alt=""
+            />
+          </li>
+          <li>
+            <img
+              src="https://pitobucket.s3.us-east-2.amazonaws.com/Footer/Twitter.svg"
+              alt=""
+            />
+          </li>
+        </ul>
       </div>
-      <div>
-        <ul className="Company">
-          <li>About Us</li>
-          <li>News</li>
-          <li>Careers</li>
-          <li>How we work</li>
+      <div className={classes.company}>
+        <h1>Company</h1>
+        <ul>
+          <li>
+            <a href="">About Us</a>
+          </li>
+          <li>
+            <a href="">News</a>
+          </li>
+          <li>
+            <a href="">Careers</a>
+          </li>
+          <li>
+            <a href="">How we work</a>
+          </li>
         </ul>
-        <ul className="Support">
-          <li>FAQ</li>
-          <li>US Office</li>
-          <li>Asia Office</li>
-          <li>Help Center</li>
+      </div>
+      <div className={classes.support}>
+        <h1>Support</h1>
+        <ul>
+          <li>
+            <a href="">FAQ</a>
+          </li>
+          <li>
+            <a href="">US Office</a>
+          </li>
+          <li>
+            <a href="">Asia Office</a>
+          </li>
+          <li>
+            <a href="">Help Center</a>
+          </li>
         </ul>
-        <ul className="More">
-          <li>Become a partner</li>
-          <li>Partner Support</li>
-          <li>Mobile app links</li>
+      </div>
+      <div className={classes.more}>
+        <h1>More</h1>
+        <ul>
+          <li>
+            <a href="">Become a partner</a>
+          </li>
+          <li>
+            <a href="">Partner Support</a>
+          </li>
+          <li>
+            <a href="">Mobile app links</a>
+          </li>
         </ul>
       </div>
     </footer>
