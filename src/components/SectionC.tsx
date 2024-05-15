@@ -23,18 +23,24 @@ const SectionC = () => {
               <input type="text" placeholder="First Name" />
               <input type="text" placeholder="Last Name" />
             </div>
-            <input type="email" placeholder="Email Adress" />
-            <label htmlFor="">Country</label>
-            <select name="country" id="">
-              <option value="Brasil">Brasil</option>
-              <option value="Spain">Spain</option>
-              <option value="USA">USA</option>
-            </select>
+            <div className={classes.ea}>
+              <input type="email" placeholder="Email Adress" />
+            </div>
+            <label htmlFor="" className={classes.country}>
+              <p>Country</p>
+              <select name="country" id="">
+                <option value="Brasil">Brasil</option>
+                <option value="Spain">Spain</option>
+                <option value="USA">USA</option>
+              </select>
+            </label>
             <select name="city" id="">
               <option value="Natal">Natal</option>
               <option value="Recife">Recife</option>
             </select>
-            <input type="text" placeholder="Referral Code" />
+            <div className={classes.ea}>
+              <input type="text" placeholder="Referral Code" />
+            </div>
             <div className={classes.check}>
               <p>I drive my own car</p>
               <label className={classes.switch}>

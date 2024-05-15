@@ -7,8 +7,7 @@ section {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: 30px;
-  gap: 24px;
+  padding: 10px;
 
   width: 1324px;
   height: 871px;
@@ -23,6 +22,8 @@ section {
   flex-direction: row;
   align-items: center;
   align-content: center;
+  justify-content: center;
+  padding-bottom: 24px;
 }
 .texto h1 {
   font-weight: 700;
@@ -47,21 +48,42 @@ img {
 }
 
 input {
-  padding: 0px 10px 0px 0px;
-  gap: 10px;
-
   width: 632px;
   height: 57px;
   background: #282828;
+
+  border-radius: 5px;
+  border-color: #ccc;
 }
 
-select {
-  padding: 0px 10px 0px 0px;
-  gap: 10px;
+.country {
+  display: flex;
+  flex-direction: column;
+}
 
-  width: 632px;
+.country p {
+  position: absolute;
+  left: 80px;
+
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.5px;
+
+  background: #282828;
+}
+select {
+  width: 1264px;
   height: 57px;
   background: #282828;
+
+  border-radius: 5px;
+  border-color: #ccc;
+}
+
+.ea input {
+  width: 1264px;
+  height: 57px;
 }
 
 input::placeholder {
@@ -90,8 +112,8 @@ input::placeholder {
   display: flex;
   flex-direction: row;
   align-items: flex-start;
-  padding-right: 20px;
-  gap: 20px;
+  padding-right: 10px;
+
   background: #282828;
 }
 
