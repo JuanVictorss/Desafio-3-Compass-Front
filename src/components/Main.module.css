@@ -23,7 +23,6 @@
 .imagem {
   height: 593.73px;
   width: 610px;
-  background: red;
 }
 
 .texto {
@@ -100,4 +99,112 @@
   flex: none;
   order: 0;
   flex-grow: 0;
+}
+
+.sectionB {
+  height: 741px;
+  width: 1440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 42px;
+}
+
+.sectionB h1 {
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 30px;
+
+  text-align: center;
+  letter-spacing: -0.25px;
+  text-transform: uppercase;
+
+  color: #fba403;
+}
+
+.sectionB h2 {
+  font-weight: 700;
+  font-size: 45px;
+  line-height: 52px;
+
+  text-align: center;
+  letter-spacing: -0.25px;
+}
+
+.sectionB li {
+  display: flex;
+  flex-direction: row;
+
+  align-items: center;
+  align-content: center;
+  padding: 24px;
+  gap: 24px;
+}
+
+.sectionB ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-content: center;
+  width: 307px;
+  background-color: #383838;
+}
+
+.carros {
+  width: 1324px;
+  height: 418px;
+}
+
+.sectionB .texto {
+  display: flex;
+
+  align-content: center;
+  align-items: center;
+  padding: 14px 0 11px;
+  gap: 6px;
+  background-color: #383838;
+}
+
+.sectionB .link {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  width: 277px;
+  height: 36px;
+
+  background-color: #383838;
+}
+
+.sectionB .carros h3 {
+  background-color: #383838;
+
+  width: 277px;
+  height: 24px;
+
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.sectionB .carros p {
+  width: 277px;
+  height: 75px;
+
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 25px;
+
+  color: #b3b3b3;
+  background-color: #383838;
+}
+
+.sectionB a {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0.1px;
+
+  color: #fba403;
+  background-color: #383838;
 }

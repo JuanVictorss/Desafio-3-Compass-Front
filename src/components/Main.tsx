@@ -30,10 +30,12 @@ const Main = () => {
             </div>
           </div>
         </section>
-        <section className={classes.sectionB}>
-          <div>
-            <h1>Why should you ride with us?</h1>
-            <h2>Best in class rides</h2>
+        <section>
+          <div className={classes.sectionB}>
+            <div className={classes.titulo}>
+              <h1>Why should you ride with us?</h1>
+              <h2>Best in class rides</h2>
+            </div>
             <div className={classes.carros}>
               <li>
                 <ul>
@@ -41,44 +43,64 @@ const Main = () => {
                     src="https://pitobucket.s3.us-east-2.amazonaws.com/Section+2/card+image.svg"
                     alt=""
                   />
-                  <h1>Basic</h1>
-                  <p>
-                    The best balance of price and comfort. You will not go wrong
-                    with our basic rides.
-                  </p>
+                  <div className={classes.texto}>
+                    <h3>Basic</h3>
+                    <p>
+                      The best balance of price and comfort. You will not go
+                      wrong with our basic rides.
+                    </p>
+                  </div>
+                  <div className={classes.link}>
+                    <a href="">LEARN MORE</a>
+                  </div>
                 </ul>
                 <ul>
                   <img
                     src="https://pitobucket.s3.us-east-2.amazonaws.com/Section+2/card+image+(1).svg"
                     alt=""
                   />
-                  <h1>Comfort</h1>
-                  <p>
-                    If comfort is your priority, this is the ride for you. It’s
-                    spacious and packed with features.
-                  </p>
+                  <div className={classes.texto}>
+                    <h3>Comfort</h3>
+                    <p>
+                      If comfort is your priority, this is the ride for you.
+                      It’s spacious and packed with features.
+                    </p>
+                  </div>
+                  <div className={classes.link}>
+                    <a href="">LEARN MORE</a>
+                  </div>
                 </ul>
                 <ul>
                   <img
                     src="https://pitobucket.s3.us-east-2.amazonaws.com/Section+2/card+image+(2).svg"
                     alt=""
                   />
-                  <h1>Business</h1>
-                  <p>
-                    Do you want to travel around the city in style? Make sure to
-                    select or business class rides.
-                  </p>
+                  <div className={classes.texto}>
+                    <h3>Business</h3>
+                    <p>
+                      Do you want to travel around the city in style? Make sure
+                      to select or business class rides.
+                    </p>
+                  </div>
+                  <div className={classes.link}>
+                    <a href="">LEARN MORE</a>
+                  </div>
                 </ul>
                 <ul>
                   <img
                     src="https://pitobucket.s3.us-east-2.amazonaws.com/Section+2/card+image+(3).svg"
                     alt=""
                   />
-                  <h1>Deluxe</h1>
-                  <p>
-                    The best ride for luxury and comfort. No compromises here.
-                    You’ll surely get what you pay for.
-                  </p>
+                  <div className={classes.texto}>
+                    <h3>Deluxe</h3>
+                    <p>
+                      The best ride for luxury and comfort. No compromises here.
+                      You’ll surely get what you pay for.
+                    </p>
+                  </div>
+                  <div className={classes.link}>
+                    <a href="">LEARN MORE</a>
+                  </div>
                 </ul>
               </li>
             </div>
