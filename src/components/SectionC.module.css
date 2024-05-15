@@ -55,6 +55,15 @@ input {
   background: #282828;
 }
 
+select {
+  padding: 0px 10px 0px 0px;
+  gap: 10px;
+
+  width: 632px;
+  height: 57px;
+  background: #282828;
+}
+
 input::placeholder {
   position: absolute;
   left: 16.5px;
@@ -141,17 +150,56 @@ input:checked + .slider:before {
   transform: translateX(26px);
 }
 
-.type {
+.checkboxCont {
   display: flex;
-  flex-direction: row;
-  align-items: flex-start;
-  align-content: center;
-  padding: 0px;
-  gap: 10px;
+  flex-wrap: wrap;
 
-  width: 620px;
-  height: 80px;
   background: #282828;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: 10px;
+  width: 146.5px;
+  height: 80px;
+  border: 1px solid #ffffff;
+  border-radius: 4px;
+
+  background: #282828;
+}
+
+.checkboxLabel p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 26px;
+
+  background: #282828;
+}
+
+.checkboxIn {
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.checkboxImg {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+
+  width: 51px;
+  height: 28px;
+  cursor: pointer;
+}
+
+.checkboxIn:checked + .checkboxImg {
+  background-color: #ccc;
+  border-radius: 6px;
 }
 
 button {

@@ -24,8 +24,16 @@ const SectionC = () => {
               <input type="text" placeholder="Last Name" />
             </div>
             <input type="email" placeholder="Email Adress" />
-            <input type="text" placeholder="Country" />
-            <input type="text" placeholder="City" />
+            <label htmlFor="">Country</label>
+            <select name="country" id="">
+              <option value="Brasil">Brasil</option>
+              <option value="Spain">Spain</option>
+              <option value="USA">USA</option>
+            </select>
+            <select name="city" id="">
+              <option value="Natal">Natal</option>
+              <option value="Recife">Recife</option>
+            </select>
             <input type="text" placeholder="Referral Code" />
             <div className={classes.check}>
               <p>I drive my own car</p>
@@ -35,11 +43,44 @@ const SectionC = () => {
               </label>
             </div>
             <p>Select your car type</p>
-            <div className={classes.type}>
-              <input type="checkbox" name="" id="" />
-              <input type="checkbox" name="" id="" />
-              <input type="checkbox" name="" id="" />
-              <input type="checkbox" name="" id="" />
+
+            <div className={classes.checkboxCont}>
+              <label className={classes.checkboxLabel}>
+                <input type="checkbox" className={classes.checkboxIn} />
+                <img
+                  src="https://pitobucket.s3.us-east-2.amazonaws.com/Section+3/Vector.svg"
+                  alt="Imagem 1"
+                  className={classes.checkboxImg}
+                />
+                <p>Luxury Car</p>
+              </label>
+              <label className={classes.checkboxLabel}>
+                <input type="checkbox" className={classes.checkboxIn} />
+                <img
+                  src="https://pitobucket.s3.us-east-2.amazonaws.com/Section+3/Card+Image+(4).svg"
+                  alt="Imagem 2"
+                  className={classes.checkboxImg}
+                />
+                <p>Semi Luxury</p>
+              </label>
+              <label className={classes.checkboxLabel}>
+                <input type="checkbox" className={classes.checkboxIn} />
+                <img
+                  src="https://pitobucket.s3.us-east-2.amazonaws.com/Section+3/Card+Image+(5).svg"
+                  alt="Imagem 3"
+                  className={classes.checkboxImg}
+                />
+                <p>SUV/Van</p>
+              </label>
+              <label className={classes.checkboxLabel}>
+                <input type="checkbox" className={classes.checkboxIn} />
+                <img
+                  src="https://pitobucket.s3.us-east-2.amazonaws.com/Section+3/Card+Image+(6).svg"
+                  alt="Imagem 4"
+                  className={classes.checkboxImg}
+                />
+                <p>Sedan</p>
+              </label>
             </div>
             <button>Submit</button>
           </form>
