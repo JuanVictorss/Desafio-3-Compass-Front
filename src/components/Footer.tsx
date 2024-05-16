@@ -11,22 +11,28 @@ function Footer() {
         <p>MyRide Inc., 2nd Floor, New York, NY 10016</p>
         <ul>
           <li>
-            <img
-              src="https://pitobucket.s3.us-east-2.amazonaws.com/Footer/Facebook.svg"
-              alt=""
-            />
+            <a href="https://www.facebook.com/compass.uol">
+              <img
+                src="https://pitobucket.s3.us-east-2.amazonaws.com/Footer/Facebook.svg"
+                alt=""
+              />
+            </a>
           </li>
           <li>
-            <img
-              src="https://pitobucket.s3.us-east-2.amazonaws.com/Footer/Instagram.svg"
-              alt=""
-            />
+            <a href="https://www.instagram.com/compass.uol/">
+              <img
+                src="https://pitobucket.s3.us-east-2.amazonaws.com/Footer/Instagram.svg"
+                alt=""
+              />
+            </a>
           </li>
           <li>
-            <img
-              src="https://pitobucket.s3.us-east-2.amazonaws.com/Footer/Twitter.svg"
-              alt=""
-            />
+            <a href="https://twitter.com/compassuol">
+              <img
+                src="https://pitobucket.s3.us-east-2.amazonaws.com/Footer/Twitter.svg"
+                alt=""
+              />
+            </a>
           </li>
         </ul>
       </div>
