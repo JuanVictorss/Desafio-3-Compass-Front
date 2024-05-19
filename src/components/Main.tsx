@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import classes from "./Main.module.css";
 
 const Main = () => {
@@ -50,8 +51,9 @@ const Main = () => {
                       wrong with our basic rides.
                     </p>
                   </div>
+                  {/* Substituído o link por um Link */}
                   <div className={classes.link}>
-                    <a href="">LEARN MORE</a>
+                    <Link to="/erro">LEARN MORE</Link>
                   </div>
                 </ul>
                 <ul>
@@ -66,8 +68,9 @@ const Main = () => {
                       It’s spacious and packed with features.
                     </p>
                   </div>
+                  {/* Substituído o link por um Link */}
                   <div className={classes.link}>
-                    <a href="">LEARN MORE</a>
+                    <Link to="/erro">LEARN MORE</Link>
                   </div>
                 </ul>
                 <ul>
@@ -82,8 +85,9 @@ const Main = () => {
                       to select or business class rides.
                     </p>
                   </div>
+                  {/* Substituído o link por um Link */}
                   <div className={classes.link}>
-                    <a href="">LEARN MORE</a>
+                    <Link to="/erro">LEARN MORE</Link>
                   </div>
                 </ul>
                 <ul>
@@ -98,8 +102,9 @@ const Main = () => {
                       You’ll surely get what you pay for.
                     </p>
                   </div>
+                  {/* Substituído o link por um Link */}
                   <div className={classes.link}>
-                    <a href="">LEARN MORE</a>
+                    <Link to="/erro">LEARN MORE</Link>
                   </div>
                 </ul>
               </li>

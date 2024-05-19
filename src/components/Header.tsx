@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import classes from "./Header.module.css";
 
 function Header() {
@@ -6,50 +7,49 @@ function Header() {
       <header className={classes.header}>
         <nav>
           <div>
-            <a href="#">
+            <Link to="/erro">
               <img
                 src="https://pitobucket.s3.us-east-2.amazonaws.com/Header/Logo+(1).svg"
                 alt=""
               />
-            </a>
+            </Link>
           </div>
           <ul>
             <li>
-              <a className={classes.home} href="#">
+              <Link className={classes.home} to="/erro">
                 Home
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="#">Getting a Taxi</a>
+              <Link to="/erro">Getting a Taxi</Link>
             </li>
             <li>
-              <a href="#">Mobile App</a>
+              <Link to="/erro">Mobile App</Link>
             </li>
             <li>
-              <a href="#">Contact Us</a>
+              <Link to="/erro">Contact Us</Link>
             </li>
           </ul>
           <div className={classes.icones}>
-            <a href="google.com">
+            <Link to="/erro">
               <img
                 src="https://pitobucket.s3.us-east-2.amazonaws.com/Header/bell-icon.svg"
                 alt=""
               />
-            </a>
+            </Link>
 
             <div className={classes.separador}></div>
 
-            <a href="google.com">
+            <Link to="/erro">
               <img
                 src="https://pitobucket.s3.us-east-2.amazonaws.com/Header/user-avatar.svg"
                 alt=""
               />
-            </a>
+            </Link>
           </div>
         </nav>
       </header>
     </div>
   );
 }
-
 export default Header;

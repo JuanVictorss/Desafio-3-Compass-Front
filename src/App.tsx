@@ -1,13 +1,20 @@
-import { Outlet } from "react-router-dom";
+import React from "react";
+import { Link, Outlet } from "react-router-dom";
+import "./App.module.css";
 
-import classes from "./App.module.css";
-
-function App() {
+const App: React.FC = () => {
   return (
-    <div className={classes.app}>
+    <div className="app">
+      <nav>
+        <ul>
+          <li>
+            <Link to="/"></Link>
+          </li>
+        </ul>
+      </nav>
       <Outlet />
     </div>
   );
-}
+};
 
 export default App;

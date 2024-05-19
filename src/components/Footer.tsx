@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import classes from "./Footer.module.css";
 
 function Footer() {
@@ -40,16 +41,16 @@ function Footer() {
         <h1>Company</h1>
         <ul>
           <li>
-            <a href="">About Us</a>
+            <Link to="/erro">About Us</Link>
           </li>
           <li>
-            <a href="">News</a>
+            <Link to="/erro">News</Link>
           </li>
           <li>
-            <a href="">Careers</a>
+            <Link to="/erro">Careers</Link>
           </li>
           <li>
-            <a href="">How we work</a>
+            <Link to="/erro">How we work</Link>
           </li>
         </ul>
       </div>
@@ -57,16 +58,16 @@ function Footer() {
         <h1>Support</h1>
         <ul>
           <li>
-            <a href="">FAQ</a>
+            <Link to="/erro">FAQ</Link>
           </li>
           <li>
-            <a href="">US Office</a>
+            <Link to="/erro">US Office</Link>
           </li>
           <li>
-            <a href="">Asia Office</a>
+            <Link to="/erro">Asia Office</Link>
           </li>
           <li>
-            <a href="">Help Center</a>
+            <Link to="/erro">Help Center</Link>
           </li>
         </ul>
       </div>
@@ -74,13 +75,13 @@ function Footer() {
         <h1>More</h1>
         <ul>
           <li>
-            <a href="">Become a partner</a>
+            <Link to="/erro">Become a partner</Link>
           </li>
           <li>
-            <a href="">Partner Support</a>
+            <Link to="/erro">Partner Support</Link>
           </li>
           <li>
-            <a href="">Mobile app links</a>
+            <Link to="/erro">Mobile app links</Link>
           </li>
         </ul>
       </div>
