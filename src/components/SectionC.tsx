@@ -1,4 +1,4 @@
-import React, { useState, ChangeEvent, FormEvent } from "react";
+import { useState, ChangeEvent, FormEvent } from "react";
 import classes from "./SectionC.module.css";
 
 const SectionC = () => {
@@ -111,6 +111,7 @@ const SectionC = () => {
                 value={formData.country}
                 onChange={handleChange}
               >
+                <option value=""></option>
                 <option value="Brasil">Brasil</option>
                 <option value="Spain">Spain</option>
                 <option value="USA">USA</option>
