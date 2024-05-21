@@ -15,3 +15,7 @@ footer {
 .pag ul {
   display: flex;
 }
+
+img {
+  background: #242424;
+}
