@@ -1,0 +1,260 @@
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.sectionC {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 30px;
+  gap: 24px;
+
+  width: 1324px;
+  height: 871px;
+
+  background: #282828;
+  border-radius: 10px;
+}
+
+.texto {
+  background: #282828;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  padding-bottom: 24px;
+}
+.texto h1 {
+  font-weight: 700;
+  font-size: 27px;
+  line-height: 36px;
+  letter-spacing: -0.25px;
+
+  color: #fba403;
+  background: #282828;
+}
+
+.texto h2 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+
+  background: #282828;
+}
+
+img {
+  background: #282828;
+}
+
+input {
+  width: 632px;
+  height: 57px;
+  background: #282828;
+
+  border-radius: 5px;
+  border-color: #ccc;
+}
+
+.country {
+  display: flex;
+  flex-direction: column;
+}
+
+.country p {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.5px;
+
+  background: #282828;
+}
+select {
+  width: 1264px;
+  height: 57px;
+  background: #282828;
+
+  border-radius: 5px;
+  border-color: #ccc;
+}
+
+.ea input {
+  width: 1264px;
+  height: 57px;
+}
+
+input::placeholder {
+  position: absolute;
+  left: 16.5px;
+  top: 16.5px;
+
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+
+  letter-spacing: 0.15px;
+
+  color: rgba(102, 102, 102, 0.87);
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px 10px 0px 0px;
+  gap: 10px;
+  background: #282828;
+}
+.nome {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding-right: 10px;
+
+  background: #282828;
+}
+
+.check {
+  display: flex;
+  justify-content: space-evenly;
+  background: #282828;
+}
+.check p {
+  width: 1228.99px;
+  background: #282828;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  border-radius: 34px;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: #fba403;
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+.checkboxCont {
+  display: flex;
+  flex-wrap: wrap;
+
+  background: #282828;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: 10px;
+  width: 146.5px;
+  height: 80px;
+  border: 1px solid #ffffff;
+  border-radius: 4px;
+
+  background: #282828;
+}
+
+.checkboxLabel p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 26px;
+
+  background: #282828;
+}
+
+.checkboxLabel input {
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.checkboxImg {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+
+  width: 51px;
+  height: 28px;
+  cursor: pointer;
+}
+
+.checkboxLabel input:checked + .checkboxImg {
+  background-color: #ccc;
+  border-radius: 6px;
+}
+
+button {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 24px;
+  gap: 10px;
+
+  width: 200px;
+  height: 56px;
+
+  background: #fba403;
+  border-radius: 6px;
+}
+
+.confirma {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  width: 1324px;
+  height: 533px;
+
+  background: #282828;
+  border-radius: 10px;
+}
+
+.confirma h1 {
+  margin-top: 46px;
+  font-weight: 700;
+  font-size: 45px;
+  line-height: 52px;
+
+  background: #282828;
+}

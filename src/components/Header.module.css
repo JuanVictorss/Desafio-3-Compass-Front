@@ -1,0 +1,42 @@
+.header {
+  height: 80px;
+  display: flex;
+  align-items: center;
+}
+
+.header nav {
+  margin-left: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.header ul {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  list-style-type: none;
+}
+
+.home {
+  color: #fba403;
+}
+
+.header div {
+  display: flex;
+  flex-direction: row;
+  margin-right: 20px;
+}
+
+.separador {
+  width: 29.78px;
+  border-right: 0.7px solid #333333;
+}
+
+.icones {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
