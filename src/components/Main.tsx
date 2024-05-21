@@ -24,7 +24,7 @@ const Main = () => {
 
                   <input type="text" placeholder="Current Location" />
 
-                  <input type="text" />
+                  <input type="text" placeholder="Your Destination" />
                   <button type="submit">FIND A DRIVER</button>
                 </form>
               </div>
