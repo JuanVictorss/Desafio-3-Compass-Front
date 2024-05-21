@@ -89,6 +89,7 @@ const SectionC = () => {
                   placeholder="First Name"
                   value={formData.firstName}
                   onChange={handleChange}
+                  required
                 />
                 <input
                   type="text"
@@ -96,6 +97,7 @@ const SectionC = () => {
                   placeholder="Last Name"
                   value={formData.lastName}
                   onChange={handleChange}
+                  required
                 />
               </div>
               <div className={classes.ea}>
@@ -105,6 +107,7 @@ const SectionC = () => {
                   placeholder="Email Address"
                   value={formData.email}
                   onChange={handleChange}
+                  required
                 />
               </div>
               <label htmlFor="" className={classes.country}>
@@ -130,6 +133,7 @@ const SectionC = () => {
                   placeholder="Referral Code"
                   value={formData.referralCode}
                   onChange={handleChange}
+                  required
                 />
               </div>
               <div className={classes.check}>
